@@ -1,0 +1,21 @@
+{
+  "description": "How to master C# and .NET in 2027: a free roadmap from beginner to senior covering C# 15, .NET 11 and .NET 10 LTS, OOP, LINQ, async, testing, ASP.NET Core, EF Core, Blazor, performance and architecture, with resources and projects.",
+  "topics": [
+    "csharp",
+    "dotnet",
+    "learn-csharp",
+    "csharp-roadmap",
+    "aspnet-core",
+    "entity-framework-core",
+    "blazor",
+    "linq",
+    "dotnet-core",
+    "backend",
+    "roadmap",
+    "programming",
+    "xaml",
+    "avalonia",
+    "cross-platform"
+  ],
+  "pages": true
+}

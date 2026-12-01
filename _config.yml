@@ -1,0 +1,6 @@
+title: "How to Master C#: The Complete 2027 Roadmap for C# and .NET"
+description: "How to master C# and .NET in 2027: a free roadmap from beginner to senior covering C# 15, .NET 11 and .NET 10 LTS, OOP, LINQ, async, testing, ASP.NET Core, EF Core, Blazor, performance and architecture, with resources and projects."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
